@@ -1,1 +1,1 @@
-This MCP server plugin will be retired on July 30th 2026. After that, we will not give any guarantee to server availability.
+The Plugin Server(responsible for connecting the gimkit client and the agentic coding terminal) has been shut down. The code for the server is inside the code. try something else or make your own server
